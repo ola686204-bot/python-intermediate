@@ -9,6 +9,9 @@ def payment_status():
 def payment_complete():
     return True
 
+def payment_failed():
+    return False
+
 
 def validate_payment(amount):
     if amount <= 10:
