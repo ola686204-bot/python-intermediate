@@ -4,3 +4,7 @@ def process_payment(amount):
 
 def payment_status():
     return "Payment pending"
+
+
+def payment_complete():
+    return True
