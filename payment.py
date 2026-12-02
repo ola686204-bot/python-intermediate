@@ -17,3 +17,6 @@ def validate_payment(amount):
     if amount <= 10:
         return False
     return True
+
+def payment_summary(amount, currency):
+    return f"Payment of {amount} {currency} has been processed."
