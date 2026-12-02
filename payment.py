@@ -11,6 +11,6 @@ def payment_complete():
 
 
 def validate_payment(amount):
-    if amount <= 0:
+    if amount <= 10:
         return False
     return True
